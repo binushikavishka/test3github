@@ -1,0 +1,53 @@
+css
+/*General styles*/
+body {
+    font-family:Arial,sans_serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+
+/* New Arrivals section */
+.new-arrivals {
+    text-align: center;
+    padding: 20px;
+    background: #48544b;
+    font-size: 200%;
+    
+}
+
+.arrival-slider img {
+    width: 150px;
+    margin: 10px;
+}
+
+/* Collections */
+.collections {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.collection {
+    position: relative;
+    width: 30%;
+}
+
+.collection img {
+    width: 100%;
+    height: 100%;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    background: rgba(0,0,0,0.5);
+    padding: 10px;
+}
